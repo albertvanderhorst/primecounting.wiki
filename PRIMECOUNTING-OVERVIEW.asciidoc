@@ -11,7 +11,7 @@ recursive : Use the legendre property to recursively split a range.
 
 meissel : A combination of recursion and sieving. Named after Meissel the first to explore these tecniques.
 
-    dynamic : Use the legendre property to reuse sieving results without actually sieving. This is a form of dynamic programming.
+dynamic : Use the legendre property to reuse sieving results without actually sieving. This is a form of dynamic programming.
 
 Languages Programs are written in i.a. Python , C , Forth , Pascal , FORTRAN. Not all programs have already been uploaded. For some programs there is a binary available, with a note for what Operating System. I appreciate that you may not want to run a program from an unknown source. There are instructions how to compile. You may not trust a compiler from an unknown source. For programs in standard languages you may have official compilers for on your favorite OS. Many programs are in Forth and uses special features e.g. parallel processing, in particular ciforth. Its source is given such that you can inspect it and build the compiler yourself easily.  
 
